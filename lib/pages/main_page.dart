@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'question_bank_page.dart';
-import 'ai_interview_page.dart';
-import 'favorite_page.dart';
-import 'profile_page.dart';
+import 'question_bank/question_bank_page.dart';
+import 'interview/ai_interview_page.dart';
+import 'favorites/favorite_page.dart';
+import 'profile/profile_page.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
